@@ -1,6 +1,6 @@
 import React from 'react';
 import { shallow } from 'enzyme';
-import FilmLink from './filmLink';
+import FilmLink from '.';
 
 describe('<FilmLink />', () => {
   it('Renders without crashing', () => {

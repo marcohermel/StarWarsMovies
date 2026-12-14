@@ -1,11 +1,10 @@
-
 export function formatDate(dateString) {
   const date = new Date(dateString);
-  let day = date.getDate() + 1;
+  let day = date.getUTCDate();
   day = day.toString().length === 1 ? `0${day}` : day;
-  let month = date.getMonth() + 1;
+  let month = date.getUTCMonth() + 1;
   month = month.toString().length === 1 ? `0${month}` : month;
-  const year = date.getFullYear();
+  const year = date.getUTCFullYear();
 
   return `${day}/${month}/${year}`;
 }

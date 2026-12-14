@@ -38,7 +38,6 @@ export default function Film({ match }) {
   );
 }
 
-
 Film.propTypes = {
   match: PropTypes.shape({
     params: PropTypes.shape({

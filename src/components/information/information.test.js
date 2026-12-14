@@ -1,6 +1,6 @@
 import React from 'react';
 import { shallow } from 'enzyme';
-import Information from './information';
+import Information from '.';
 
 describe('<Information />', () => {
   it('Renders without crashing', () => {
