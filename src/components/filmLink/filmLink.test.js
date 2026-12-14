@@ -7,7 +7,7 @@ describe('<FilmLink />', () => {
     const film = {
       title: 'A New Hope',
       episode_id: 4,
-      url: 'https://swapi.co/api/films/1/',
+      url: 'https://swapi.dev/api/films/1/',
     };
 
     const wrapper = shallow(<FilmLink film={film} />);
