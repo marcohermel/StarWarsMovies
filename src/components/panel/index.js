@@ -1,4 +1,3 @@
-
 import React from 'react';
 import './panel.scss';
 import PropTypes from 'prop-types';

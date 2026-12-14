@@ -14,7 +14,7 @@ export default function FilmLink({ film }) {
       <img src={faixa} className="img50" alt="faixa" />
       <Link to={`/film/${id}`}>
         <div className="episode">
-                    Episode&nbsp;
+          Episode&nbsp;
           {romanize(film.episode_id)}
         </div>
         <div className="filmTitle">

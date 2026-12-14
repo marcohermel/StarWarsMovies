@@ -1,4 +1,3 @@
-
 export function formatDate(dateString) {
   const date = new Date(dateString);
   let day = date.getDate() + 1;

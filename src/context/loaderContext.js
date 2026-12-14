@@ -6,7 +6,7 @@ export const LoaderContext = React.createContext({
   setLoading: () => {},
 });
 
-const LoaderContextProvider = ({ children }) => {
+function LoaderContextProvider({ children }) {
   const [isLoadingComponent, setIsLoadingComponent] = useState(true);
 
   const loadingHandler = (flag) => {
@@ -20,7 +20,7 @@ const LoaderContextProvider = ({ children }) => {
       {children}
     </LoaderContext.Provider>
   );
-};
+}
 LoaderContextProvider.propTypes = {
   children: PropTypes.oneOfType([
     PropTypes.arrayOf(PropTypes.node),
